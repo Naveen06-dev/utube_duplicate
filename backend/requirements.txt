@@ -1,0 +1,15 @@
+# Core API
+fastapi
+uvicorn[standard]
+
+# Machine Learning - Traditional
+scikit-learn
+pandas
+numpy
+
+# Machine Learning - Deep Learning
+tensorflow>=2.10.0
+
+# Database & External APIs
+firebase-admin
+google-api-python-client
